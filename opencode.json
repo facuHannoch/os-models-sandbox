@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "ollama-local": {
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://localhost:11434/v1"
+      },
+      "models": {
+        "lfm2.5": {},
+        "gemma4:12b-mlx": {},
+        "gemma4:e2b-mlx": {}
+      }
+    } 
+  },
+  "model": "ollama-local/gemma4:12b-mlx"
+}

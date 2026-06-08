@@ -1,0 +1,1 @@
+export function greet(name) {\n  return `Hello, ${name}!`;\n}
